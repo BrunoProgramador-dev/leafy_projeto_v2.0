@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --cor-branco: #ffffff;
+  --roxo-principal: #5b52e8;
+  --roxo-secundario: #958fe5;
+  --roxo-claro: #dcd6ff;
+  --texto-escuro: #1b2230;
+  --texto-claro: #6b7280;
+
+  --fonte-texto: "Poppins";
+}
+
+body {
+  background-color: var(--cor-branco);
+  font-family: var(--fonte-texto), sans-serif;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 65px;
+}
+
+.logo {
+  display: flex;
+  height: 130px;
+}
+
+.cabecalho__naveg {
+  display: flex;
+  flex-direction: row;
+  margin-left: 25%;
+  gap: 2rem;
+}
+
+.link__navbar {
+  color: var(--texto-escuro);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: 0.5s ease;
+}
+
+.link__navbar:hover {
+  border-bottom: 2px solid var(--roxo-principal);
+}
+
+.link__navbar:focus {
+  color: var(--roxo-principal);
+  border-bottom: 2px solid var(--roxo-principal);
+}
+
+.ativo {
+  color: var(--roxo-principal);
+  border-bottom: 2px solid var(--roxo-principal);
+}
+
+.botao__cadastrar {
+  text-decoration: none;
+  padding: 6px 20px;
+  border: 1px solid var(--roxo-principal);
+  border-radius: 8px;
+  background-color: var(--roxo-principal);
+  color: var(--cor-branco);
+  margin: 0 10% 0 25%;
+}
+
+.botao__cadastrar:hover {
+  border: 1px solid var(--roxo-secundario);
+  background-color: var(--roxo-secundario);
+}
+
+.principal {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  background-image: url("../assets/objetos.png");
+  background-repeat: no-repeat;
+  background-position: right;
+  background-color: var(--roxo-claro);
+}
+
+.principal__titulo {
+  color: var(--texto-escuro);
+  font-weight: 600;
+}
+
+.principal__texto {
+  color: var(--texto-claro);
+  margin: 0.8rem 0 2rem 0;
+}
+
+.container__botao {
+  border: 1px solid var(--roxo-principal);
+  background-color: var(--roxo-principal);
+  padding: 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--cor-branco);
+}
+
+.container__botao:hover {
+  border: 1px solid var(--roxo-secundario);
+  background-color: var(--roxo-secundario);
+}
+
+.container__principal {
+  margin: 20%;
+}
+
+.beneficios {
+  margin: 3rem;
+  text-align: center;
+  background-color: var(--cor-branco);
+}
+
+.beneficios__titulo {
+  color: var(--texto-escuro);
+}
+
+.beneficios__texto {
+  color: var(--texto-claro);
+  margin: 1rem 0;
+}
+
+.cards__beneficios {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  list-style-type: none;
+  margin: 0 2rem;
+}
+
+.card {
+  flex: 1;
+  margin: 1rem;
+  padding-bottom: 2rem;
+  border: 1px solid rgb(178, 168, 168);
+  border-radius: 10px;
+}
+
+.card__titulo {
+  color: var(--texto-escuro);
+}
+
+.card__texto {
+  color: var(--texto-claro);
+  margin: 1rem;
+}
+
+.card__imagem {
+  height: 130px;
+}
+
+.rodape {
+  font-size: 12px;
+  text-align: center;
+  color: var(--texto-claro);
+}
